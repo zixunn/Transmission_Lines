@@ -1,4 +1,4 @@
-<h1 align="center">Transmission_Lines</h1>
+<h1 align="center">Transmission Lines</h1>
 <p align="center"><b>InSAR-based deformation-risk analysis for power transmission infrastructure on the U.S. Gulf Coast</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.x-3776AB?logo=python&logoColor=white" alt="python">
